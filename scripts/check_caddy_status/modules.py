@@ -69,7 +69,10 @@ def check_module_updates():
 
         if is_first_run:
             log.info(f"    First run — recorded SHA: {current_sha[:12]}")
-        elif stored_sha and current_sha != stored_sha:
+        elif not stored_sha:
+            changed_modules.append(module_name)
+            log.info(f"    NEW MODULE — recorded SHA: {current_sha[:12]}")
+        elif current_sha != stored_sha:
             changed_modules.append(module_name)
             log.info(f"    CHANGED: {stored_sha[:12]} -> {current_sha[:12]}")
         else:

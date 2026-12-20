@@ -6,6 +6,7 @@ Usage:
 """
 
 import argparse
+import os
 import sys
 from datetime import datetime, timezone
 
@@ -79,6 +80,9 @@ def main():
     elif modules_changed:
         needs_build = True
         build_reason = "module_update"
+    elif os.environ.get("FORCE_BUILD", "").lower() == "true":
+        needs_build = True
+        build_reason = "scheduled_rebuild"
 
     log.set_summary("Build Decision", f"{'Yes' if needs_build else 'No'} (reason: {build_reason})")
     _set_outputs(needs_build=needs_build, version=latest_gh_tag, reason=build_reason, module_update=modules_changed, dry_run=dry_run)
