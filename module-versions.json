@@ -1,25 +1,25 @@
 {
-  "last_checked": "2026-12-22T04:44:22.313974+00:00",
+  "last_checked": "2026-12-22T13:08:26.671487+00:00",
   "modules": {
     "github.com/caddy-dns/cloudflare": {
       "repo": "caddy-dns/cloudflare",
       "last_commit_sha": "a8737d095ad5a48ca031cea6ab704057dbc2d250",
-      "last_checked": "2026-12-22T04:44:21.689086+00:00"
+      "last_checked": "2026-12-22T13:08:25.750112+00:00"
     },
     "github.com/WeidiDeng/caddy-cloudflare-ip": {
       "repo": "WeidiDeng/caddy-cloudflare-ip",
       "last_commit_sha": "f53b62aa13cb7ad79c8b47aacc3f2f03989b67e5",
-      "last_checked": "2026-12-22T04:44:21.900393+00:00"
+      "last_checked": "2026-12-22T13:08:26.048576+00:00"
     },
     "github.com/fvbommel/caddy-combine-ip-ranges": {
       "repo": "fvbommel/caddy-combine-ip-ranges",
       "last_commit_sha": "5624d08f5f9e788816bdd877b7c81280c69b434e",
-      "last_checked": "2026-12-22T04:44:22.116861+00:00"
+      "last_checked": "2026-12-22T13:08:26.367815+00:00"
     },
     "github.com/lucaslorentz/caddy-docker-proxy/v2": {
       "repo": "lucaslorentz/caddy-docker-proxy",
-      "last_commit_sha": "37efeeb4133ef7e631cb18db0255f4ac949bda07",
-      "last_checked": "2026-12-22T04:44:22.313948+00:00"
+      "last_commit_sha": "5344c8e566f3e8b632ee079c3ea9fbdbf7afa18d",
+      "last_checked": "2026-12-22T13:08:26.671451+00:00"
     }
   }
 }
