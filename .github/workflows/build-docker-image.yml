@@ -155,10 +155,11 @@ jobs:
           docker pull "${IMAGE}"
           echo "Checking caddy version..."
           docker run --rm "${IMAGE}" caddy version
-          echo "Checking cloudflare module is loaded..."
-          docker run --rm "${IMAGE}" caddy list-modules | grep -q "dns.providers.cloudflare"
-          echo "Checking docker_proxy module is loaded..."
-          docker run --rm "${IMAGE}" caddy list-modules | grep -q "docker_proxy"
+          echo "Checking required modules are loaded..."
+          MODULES=$(docker run --rm "${IMAGE}" caddy list-modules)
+          for mod in dns.providers.cloudflare docker_proxy crowdsec http.handlers.crowdsec http.handlers.appsec; do
+            echo "${MODULES}" | grep -qx "${mod}" || { echo "::error::Missing module: ${mod}"; exit 1; }
+          done
           echo "Build verification passed."
 
       - name: Create GitHub Release

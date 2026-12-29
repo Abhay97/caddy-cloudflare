@@ -27,6 +27,7 @@ MODULES = [
     {"module": "github.com/WeidiDeng/caddy-cloudflare-ip", "repo": "WeidiDeng/caddy-cloudflare-ip"},
     {"module": "github.com/fvbommel/caddy-combine-ip-ranges", "repo": "fvbommel/caddy-combine-ip-ranges"},
     {"module": "github.com/lucaslorentz/caddy-docker-proxy/v2", "repo": "lucaslorentz/caddy-docker-proxy"},
+    {"module": "github.com/hslatman/caddy-crowdsec-bouncer", "repo": "hslatman/caddy-crowdsec-bouncer"},
 ]
 
 # Path to module version tracking file (repo root)
